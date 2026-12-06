@@ -12,7 +12,7 @@ sstp-client -h <ip/domain[:port]> -u <user> -p <password> [-k] [--default-route]
 
 ```bash
 rustup target add aarch64-unknown-linux-musl
-pip install ziglang            # atau pasang zig dari ziglang.org
+pip install ziglang            # atau pasang zig dari ziglang.org, di arch paru zig
 cargo install cargo-zigbuild
 
 cargo zigbuild --release --target aarch64-unknown-linux-musl
